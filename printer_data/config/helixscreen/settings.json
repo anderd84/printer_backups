@@ -131,7 +131,7 @@
             "temperature_sensor cartographer",
             "temperature_sensor host"
           ],
-          "timestamp": "2026-11-28T00:34:33Z"
+          "timestamp": "2026-11-28T00:40:27Z"
         },
         "optional": [
           "temperature_fan controller_fan_rear",
