@@ -117,6 +117,16 @@
         "timestamp": 1796503377,
         "total": 546,
         "window": 1
+      },
+      {
+        "heating": 80,
+        "phases": {
+          "Z_TILT": 12
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796505730,
+        "total": 521,
+        "window": 1
       }
     ]
   },
@@ -124,8 +134,8 @@
     "default": {
       "bed_occupancy": {
         "cleared": "{\"filename\":\"\",\"job_id\":\"000001\",\"object_height\":0.0,\"start_time\":1795805211.5234067}",
-        "last_occupied": "{\"filename\":\"retraction_tower_PETG_12m45s.gcode\",\"job_id\":\"000008\",\"object_height\":21.4,\"start_time\":1796502830.998841}",
-        "outlines": "{\"filename\":\"retraction_tower_PETG_12m45s.gcode\",\"objects\":[[[103.0,120.5],[103.1,119.7],[103.4,119.0],[103.9,118.4],[104.5,117.9],[105.2,117.6],[106.0,117.5],[140.8,117.6],[141.5,117.9],[142.1,118.4],[142.6,119.0],[142.9,119.7],[143.0,120.5],[142.9,130.3],[142.6,131.0],[142.1,131.6],[141.5,132.1],[140.8,132.4],[140.0,132.5],[105.2,132.4],[104.5,132.1],[103.9,131.6],[103.4,131.0],[103.1,130.3],[103.0,120.5]]]}"
+        "last_occupied": "{\"filename\":\"Voron_Design_Cube_v7_PETG_24m12s.gcode\",\"job_id\":\"000009\",\"object_height\":30.0,\"start_time\":1796505209.2678838}",
+        "outlines": "{\"filename\":\"Voron_Design_Cube_v7_PETG_24m12s.gcode\",\"objects\":[[[108.0,110.0],[138.0,110.0],[138.0,140.0],[108.0,140.0],[108.0,110.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -219,20 +229,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 5.563333333334109
+            "used_h": 5.96861111111195
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 5.563333333334109
+            "used_h": 5.96861111111195
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 5.563333333334109
+            "used_h": 5.96861111111195
           }
         },
-        "total_h": 5.563333333334109
+        "total_h": 5.96861111111195
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -384,10 +394,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.21729117631912231
+        "heat_rate": 0.1946663111448288
       },
       "heater_bed": {
-        "heat_rate": 1.6373214721679688
+        "heat_rate": 1.4189717769622803
       }
     }
   },
