@@ -63,7 +63,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Voron Trident Handles_PETG_5h23m.gcode\",\"job_id\":\"000001\",\"object_height\":28.9,\"start_time\":1795805211.5234067}",
+        "cleared": "{\"filename\":\"\",\"job_id\":\"000001\",\"object_height\":0.0,\"start_time\":1795805211.5234067}",
+        "last_occupied": "",
         "outlines": "{\"filename\":\"Voron Trident Handles_PETG_5h23m.gcode\",\"objects\":[[[35.8,46.3],[181.8,46.3],[209.8,54.7],[210.2,55.1],[210.2,67.3],[209.8,67.7],[180.8,67.7],[35.8,56.3],[35.8,46.3]],[[25.9,137.7],[220.1,137.7],[220.1,203.7],[25.9,203.7]],[[25.9,69.7],[220.1,69.7],[220.1,135.7],[25.9,135.7]]]}"
       },
       "default_macros": {
