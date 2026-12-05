@@ -134,8 +134,8 @@
     "default": {
       "bed_occupancy": {
         "cleared": "{\"filename\":\"\",\"job_id\":\"000001\",\"object_height\":0.0,\"start_time\":1795805211.5234067}",
-        "last_occupied": "{\"filename\":\"Voron_Design_Cube_v7_PETG_24m12s.gcode\",\"job_id\":\"000009\",\"object_height\":30.0,\"start_time\":1796505209.2678838}",
-        "outlines": "{\"filename\":\"Voron_Design_Cube_v7_PETG_24m12s.gcode\",\"objects\":[[[108.0,110.0],[138.0,110.0],[138.0,140.0],[108.0,140.0],[108.0,110.0]]]}"
+        "last_occupied": "{\"filename\":\"[a]_exhaust_grill_PETG_20m52s.gcode\",\"job_id\":\"00000A\",\"object_height\":5.6,\"start_time\":1796507332.2884715}",
+        "outlines": "{\"filename\":\"[a]_exhaust_grill_PETG_20m52s.gcode\",\"objects\":[[[49.8,131.4],[49.9,127.2],[50.3,123.0],[51.2,116.8],[52.1,112.7],[52.5,111.8],[53.3,110.6],[54.6,109.9],[55.5,109.7],[198.9,109.7],[199.8,109.9],[200.7,110.3],[201.4,111.0],[201.9,111.8],[202.8,114.7],[203.6,118.8],[204.1,123.0],[204.6,129.3],[204.6,143.7],[204.1,145.1],[203.2,146.2],[202.0,147.0],[200.6,147.2],[53.3,147.2],[52.4,147.0],[51.1,146.2],[50.5,145.5],[49.9,144.2],[49.8,143.2],[49.8,131.4]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
