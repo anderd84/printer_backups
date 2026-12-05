@@ -64,11 +64,26 @@
     "jog_mode": 1,
     "jog_step": 10.0
   },
+  "print_start_history": {
+    "entries": [
+      {
+        "heating": 91,
+        "phases": {
+          "HOMING": 16,
+          "Z_TILT": 28
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796490199,
+        "total": 531,
+        "window": 1
+      }
+    ]
+  },
   "printers": {
     "default": {
       "bed_occupancy": {
         "cleared": "{\"filename\":\"\",\"job_id\":\"000001\",\"object_height\":0.0,\"start_time\":1795805211.5234067}",
-        "last_occupied": "{\"filename\":\"[a]_exhaust_grill_PETG_35m21s.gcode\",\"job_id\":\"000002\",\"object_height\":5.6,\"start_time\":1796488035.9799163}",
+        "last_occupied": "{\"filename\":\"[a]_exhaust_grill_PETG_35m21s.gcode\",\"job_id\":\"000003\",\"object_height\":5.6,\"start_time\":1796489667.9402266}",
         "outlines": "{\"filename\":\"[a]_exhaust_grill_PETG_35m21s.gcode\",\"objects\":[[[51.0,122.6],[51.1,118.4],[51.4,114.2],[52.4,108.0],[53.3,103.9],[53.6,103.0],[54.5,101.8],[55.7,101.1],[56.7,100.9],[200.0,100.9],[201.0,101.1],[201.8,101.5],[202.6,102.2],[203.1,103.0],[203.9,105.9],[204.7,110.1],[205.3,114.2],[205.7,120.5],[205.7,134.9],[205.3,136.3],[204.4,137.4],[203.2,138.2],[201.8,138.4],[54.5,138.4],[53.5,138.2],[52.3,137.4],[51.7,136.7],[51.1,135.4],[51.0,134.4],[51.0,122.6]]]}"
       },
       "default_macros": {
@@ -163,20 +178,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 3.4677777777782257
+            "used_h": 4.021388888889423
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 3.4677777777782257
+            "used_h": 4.021388888889423
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 3.4677777777782257
+            "used_h": 4.021388888889423
           }
         },
-        "total_h": 3.4677777777782257
+        "total_h": 4.021388888889423
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -324,6 +339,16 @@
   "telemetry_enabled": false,
   "theme": {
     "preset": 0
+  },
+  "thermal": {
+    "rates": {
+      "extruder": {
+        "heat_rate": 0.20760607719421387
+      },
+      "heater_bed": {
+        "heat_rate": 1.4709802865982056
+      }
+    }
   },
   "tour": {
     "completed": true,
