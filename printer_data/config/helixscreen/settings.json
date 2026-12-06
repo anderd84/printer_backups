@@ -411,11 +411,11 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 0,
+                  "col": 10,
                   "colspan": 2,
                   "enabled": true,
                   "id": "shutdown",
-                  "row": 0,
+                  "row": 6,
                   "rowspan": 2
                 }
               ]
