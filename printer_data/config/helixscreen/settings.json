@@ -449,6 +449,14 @@
                   "id": "camera",
                   "row": 0,
                   "rowspan": 4
+                },
+                {
+                  "col": 0,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "favorite_macro:1",
+                  "row": 4,
+                  "rowspan": 2
                 }
               ]
             }
