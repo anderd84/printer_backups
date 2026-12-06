@@ -433,6 +433,14 @@
                   "id": "host_health",
                   "row": 6,
                   "rowspan": 2
+                },
+                {
+                  "col": 1,
+                  "colspan": 1,
+                  "enabled": true,
+                  "id": "maintenance",
+                  "row": 0,
+                  "rowspan": 2
                 }
               ]
             }
