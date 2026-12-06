@@ -428,6 +428,7 @@
     "pause": "",
     "purge": "BUCKET_PURGE",
     "quick_button_3": "purge",
+    "quick_button_4": "clean_nozzle",
     "resume": "",
     "screws_tilt": "",
     "unload_filament": ""
