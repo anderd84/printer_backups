@@ -298,7 +298,7 @@
           },
           "grid": "12x8",
           "main_page_index": 0,
-          "next_page_id": 1,
+          "next_page_id": 2,
           "pages": [
             {
               "id": "main",
@@ -398,6 +398,10 @@
                   "rowspan": 2
                 }
               ]
+            },
+            {
+              "id": "page_1",
+              "widgets": []
             }
           ]
         }
