@@ -441,6 +441,14 @@
                   "id": "maintenance",
                   "row": 4,
                   "rowspan": 2
+                },
+                {
+                  "col": 0,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "camera",
+                  "row": 0,
+                  "rowspan": 4
                 }
               ]
             }
