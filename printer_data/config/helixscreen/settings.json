@@ -421,7 +421,7 @@
     "bed_level": "",
     "bed_mesh": "",
     "cancel": "",
-    "clean_nozzle": "",
+    "clean_nozzle": "BUCKET_WIPE",
     "heat_soak": "",
     "load_filament": "",
     "park_toolhead": "",
