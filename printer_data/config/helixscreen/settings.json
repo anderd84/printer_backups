@@ -440,7 +440,7 @@
                   "enabled": true,
                   "id": "maintenance",
                   "row": 3,
-                  "rowspan": 3
+                  "rowspan": 2
                 }
               ]
             }
