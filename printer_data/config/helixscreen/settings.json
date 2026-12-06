@@ -425,6 +425,14 @@
                   "id": "firmware_restart",
                   "row": 4,
                   "rowspan": 2
+                },
+                {
+                  "col": 6,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "host_health",
+                  "row": 6,
+                  "rowspan": 2
                 }
               ]
             }
