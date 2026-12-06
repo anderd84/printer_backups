@@ -403,8 +403,8 @@
               "id": "page_1",
               "widgets": [
                 {
-                  "col": 0,
-                  "colspan": 4,
+                  "col": 6,
+                  "colspan": 6,
                   "enabled": true,
                   "id": "display_message",
                   "row": 0,
