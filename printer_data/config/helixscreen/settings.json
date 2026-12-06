@@ -408,7 +408,7 @@
                   "enabled": true,
                   "id": "display_message",
                   "row": 0,
-                  "rowspan": 2
+                  "rowspan": 4
                 },
                 {
                   "col": 10,
