@@ -401,7 +401,16 @@
             },
             {
               "id": "page_1",
-              "widgets": []
+              "widgets": [
+                {
+                  "col": 0,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "display_message",
+                  "row": 0,
+                  "rowspan": 2
+                }
+              ]
             }
           ]
         }
