@@ -444,7 +444,7 @@
                 },
                 {
                   "col": 0,
-                  "colspan": 4,
+                  "colspan": 6,
                   "enabled": true,
                   "id": "camera",
                   "row": 0,
