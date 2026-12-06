@@ -427,6 +427,7 @@
     "park_toolhead": "",
     "pause": "",
     "purge": "BUCKET_PURGE",
+    "quick_button_3": "purge",
     "resume": "",
     "screws_tilt": "",
     "unload_filament": ""
