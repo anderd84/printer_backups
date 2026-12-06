@@ -422,7 +422,7 @@
     "bed_mesh": "",
     "cancel": "",
     "clean_nozzle": "BUCKET_WIPE",
-    "heat_soak": "",
+    "heat_soak": "PREHEAT_CHAMBER",
     "load_filament": "",
     "park_toolhead": "",
     "pause": "",
