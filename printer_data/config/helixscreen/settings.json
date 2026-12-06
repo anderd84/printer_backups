@@ -435,11 +435,11 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 3,
-                  "colspan": 1,
+                  "col": 10,
+                  "colspan": 2,
                   "enabled": true,
                   "id": "maintenance",
-                  "row": 3,
+                  "row": 2,
                   "rowspan": 2
                 }
               ]
