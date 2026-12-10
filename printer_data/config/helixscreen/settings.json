@@ -215,6 +215,16 @@
         "timestamp": 1796864444,
         "total": 179,
         "window": 1
+      },
+      {
+        "heating": 32,
+        "phases": {
+          "Z_TILT": 1
+        },
+        "temp_bucket": 1,
+        "timestamp": 1796865436,
+        "total": 203,
+        "window": 1
       }
     ]
   },
@@ -222,7 +232,7 @@
     "default": {
       "bed_occupancy": {
         "cleared": "{\"filename\":\"\",\"job_id\":\"000010\",\"object_height\":0.0,\"start_time\":1796582962.819961}",
-        "last_occupied": "{\"filename\":\"Ultimate First Layer and Adhesion Calibration_PLA_8m36s.gcode\",\"job_id\":\"000016\",\"object_height\":0.45,\"start_time\":1796864265.2358272}",
+        "last_occupied": "{\"filename\":\"Ultimate First Layer and Adhesion Calibration_PLA_8m36s.gcode\",\"job_id\":\"000017\",\"object_height\":0.45,\"start_time\":1796865232.3691003}",
         "outlines": "{\"filename\":\"Ultimate First Layer and Adhesion Calibration_PLA_8m36s.gcode\",\"objects\":[[[6.0,27.5],[240.0,27.5],[240.0,222.5],[6.0,222.5]]]}"
       },
       "default_macros": {
@@ -317,20 +327,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 12.083888888877633
+            "used_h": 12.2299999999883
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 12.083888888877633
+            "used_h": 12.2299999999883
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 12.083888888877633
+            "used_h": 12.2299999999883
           }
         },
-        "total_h": 12.083888888877633
+        "total_h": 12.2299999999883
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -551,7 +561,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.20597273111343384
+        "heat_rate": 0.19530412554740906
       },
       "heater_bed": {
         "heat_rate": 1.8256486654281616
