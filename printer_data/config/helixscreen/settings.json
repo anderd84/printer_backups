@@ -73,16 +73,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 98,
-        "phases": {
-          "Z_TILT": 28
-        },
-        "temp_bucket": 2,
-        "timestamp": 1796503377,
-        "total": 546,
-        "window": 1
-      },
-      {
         "heating": 80,
         "phases": {
           "Z_TILT": 12
@@ -224,6 +214,16 @@
         "timestamp": 1796867941,
         "total": 1611,
         "window": 1
+      },
+      {
+        "heating": 14,
+        "phases": {
+          "Z_TILT": 72
+        },
+        "temp_bucket": 1,
+        "timestamp": 1796868251,
+        "total": 126,
+        "window": 1
       }
     ]
   },
@@ -231,7 +231,7 @@
     "default": {
       "bed_occupancy": {
         "cleared": "{\"filename\":\"\",\"job_id\":\"000010\",\"object_height\":0.0,\"start_time\":1796582962.819961}",
-        "last_occupied": "{\"filename\":\"Cube_PLA_2m7s.gcode\",\"job_id\":\"000018\",\"object_height\":0.45,\"start_time\":1796866330.4457922}",
+        "last_occupied": "{\"filename\":\"Cube_PLA_2m7s.gcode\",\"job_id\":\"000019\",\"object_height\":0.45,\"start_time\":1796868124.9355528}",
         "outlines": "{\"filename\":\"Cube_PLA_2m7s.gcode\",\"objects\":[[[0.7,33.5],[10.7,33.5],[10.7,233.5],[0.7,233.5],[0.7,33.5]]]}"
       },
       "default_macros": {
@@ -326,20 +326,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 12.268333333321516
+            "used_h": 12.306666666654733
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 12.268333333321516
+            "used_h": 12.306666666654733
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 12.268333333321516
+            "used_h": 12.306666666654733
           }
         },
-        "total_h": 12.268333333321516
+        "total_h": 12.306666666654733
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -560,7 +560,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.19969572126865387
+        "heat_rate": 0.2090654969215393
       },
       "heater_bed": {
         "heat_rate": 1.8256486654281616
